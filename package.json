@@ -1,0 +1,43 @@
+{
+  "name": "local-proot-clean",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "DSH Go 手机端插件：快速扫描系统缓存并删除全部，工作区垃圾由 AI 经插件代为清理，rm -rf 仅允许工作区内通过插件执行",
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "环境清理",
+      "en": "Proot Clean"
+    },
+    "icon": "clear",
+    "wants": [],
+    "contributes": {
+      "panels": [
+        {
+          "id": "clean",
+          "title": {
+            "zh": "环境清理",
+            "en": "Proot Clean"
+          },
+          "icon": "clear",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
+      ]
+    }
+  }
+}
