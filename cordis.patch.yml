@@ -1,4 +1,4 @@
 # id: 与现有插件不冲突；name: 必须等于 package.json 的 name
 - insert:
-    - id: local-proot-clean
-      name: local-proot-clean
+    - id: dshgo-proot-clean
+      name: dshgo-proot-clean
