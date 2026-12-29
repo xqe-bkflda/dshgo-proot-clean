@@ -45,13 +45,10 @@ AI 调用过本插件扫描、且删除命令命中扫描结果时，shell 里�
 
 ## 安装
 
+在 DSH Go 的「插件 → 社区目录 / DSH Go 市场」里搜 `dshgo-proot-clean` 一键安装，或命令行：
+
 ```sh
-TMP=$(mktemp -d)
-curl -fsSL https://codeload.github.com/xqe-bkflda/dshgo-proot-clean/tar.gz/refs/heads/main \
-  | tar xz -C "$TMP"
-mkdir -p ~/.dsh/dsh-go/plugins
-cp -r "$TMP/dshgo-proot-clean-main" ~/.dsh/dsh-go/plugins/local-proot-clean
-dsh plugin --profile web add ~/.dsh/dsh-go/plugins/local-proot-clean
+dsh plugin --profile web add dshgo-proot-clean
 ```
 
 装完重启引擎，打开 `插件` → `环境清理`。
